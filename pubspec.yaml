@@ -1,0 +1,16 @@
+name: url_extractor
+description: URL front-end and API extractor
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.2
+  archive: ^3.6.1
+  share_plus: 10.0.2
+flutter:
+  uses-material-design: true
